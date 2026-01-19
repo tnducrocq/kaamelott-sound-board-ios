@@ -3,11 +3,12 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 46;
+	objectVersion = 56;
 	objects = {
 
 /* Begin PBXBuildFile section */
 		5B2FDCCD191C118686342ABC /* Pods_kaamelott.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 33BF01A0C3AF2E75787CF4D0 /* Pods_kaamelott.framework */; };
+		F0A1B2C3D4E5F60718293A4B /* StringSearchExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A1B2C3D4E5F60718293A4A /* StringSearchExtension.swift */; };
 		EA10B35E1E9666B800F6C3B8 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA10B35D1E9666B800F6C3B8 /* AppDelegate.swift */; };
 		EA10B3631E9666B800F6C3B8 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = EA10B3611E9666B800F6C3B8 /* Main.storyboard */; };
 		EA10B3651E9666B800F6C3B8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EA10B3641E9666B800F6C3B8 /* Assets.xcassets */; };
@@ -30,6 +31,7 @@
 		33BF01A0C3AF2E75787CF4D0 /* Pods_kaamelott.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_kaamelott.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		53E0EF16A8304AE053B2B8C8 /* Pods-kaamelott.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-kaamelott.release.xcconfig"; path = "Pods/Target Support Files/Pods-kaamelott/Pods-kaamelott.release.xcconfig"; sourceTree = "<group>"; };
 		A91BCB9AB62AF6D95F06575D /* Pods-kaamelott.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-kaamelott.debug.xcconfig"; path = "Pods/Target Support Files/Pods-kaamelott/Pods-kaamelott.debug.xcconfig"; sourceTree = "<group>"; };
+		F0A1B2C3D4E5F60718293A4A /* StringSearchExtension.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = StringSearchExtension.swift; path = utils/StringSearchExtension.swift; sourceTree = "<group>"; };
 		EA10B35A1E9666B800F6C3B8 /* kaamelott.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = kaamelott.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		EA10B35D1E9666B800F6C3B8 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		EA10B3621E9666B800F6C3B8 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
@@ -141,6 +143,7 @@
 			children = (
 				EAB6189A1E9681A900EC2EF6 /* SequenceExtension.swift */,
 				EAB6189C1E9683A300EC2EF6 /* UIColorExtension.swift */,
+				F0A1B2C3D4E5F60718293A4A /* StringSearchExtension.swift */,
 			);
 			name = utils;
 			sourceTree = "<group>";
@@ -157,7 +160,6 @@
 				EA10B3571E9666B800F6C3B8 /* Frameworks */,
 				EA10B3581E9666B800F6C3B8 /* Resources */,
 				520D6903A35DA74566F05731 /* [CP] Embed Pods Frameworks */,
-				950098ABEEDAE513C089C4BA /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -174,22 +176,22 @@
 		EA10B3521E9666B800F6C3B8 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastSwiftUpdateCheck = 0830;
-				LastUpgradeCheck = 0830;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
 				ORGANIZATIONNAME = hubmobile;
 				TargetAttributes = {
 					EA10B3591E9666B800F6C3B8 = {
 						CreatedOnToolsVersion = 8.3;
-						DevelopmentTeam = 8FH9PSF7AS;
 						ProvisioningStyle = Automatic;
 					};
 				};
 			};
 			buildConfigurationList = EA10B3551E9666B800F6C3B8 /* Build configuration list for PBXProject "kaamelott" */;
-			compatibilityVersion = "Xcode 3.2";
+			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = English;
 			hasScannedForEncodings = 0;
 			knownRegions = (
+				English,
 				en,
 				Base,
 			);
@@ -223,29 +225,20 @@
 			buildActionMask = 2147483647;
 			files = (
 			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-kaamelott/Pods-kaamelott-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
 			inputPaths = (
 			);
 			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-kaamelott/Pods-kaamelott-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
 			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-kaamelott/Pods-kaamelott-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		950098ABEEDAE513C089C4BA /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-			);
-			name = "[CP] Copy Pods Resources";
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-kaamelott/Pods-kaamelott-resources.sh\"\n";
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-kaamelott/Pods-kaamelott-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 		B747331FCA6B85361BFB1ACD /* [CP] Check Pods Manifest.lock */ = {
@@ -254,13 +247,16 @@
 			files = (
 			);
 			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
 			);
 			name = "[CP] Check Pods Manifest.lock";
 			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-kaamelott-checkManifestLockResult.txt",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_ROOT}/../Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n";
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -276,6 +272,7 @@
 				EA122E231E96754400F88C33 /* Kaamelott.xcdatamodeld in Sources */,
 				EAB6189B1E9681A900EC2EF6 /* SequenceExtension.swift in Sources */,
 				EAB6189D1E9683A300EC2EF6 /* UIColorExtension.swift in Sources */,
+				F0A1B2C3D4E5F60718293A4B /* StringSearchExtension.swift in Sources */,
 				EA10B3711E96670F00F6C3B8 /* Sound.swift in Sources */,
 				EAB618B11E976C0E00EC2EF6 /* SoundProvider.swift in Sources */,
 				EA10B35E1E9666B800F6C3B8 /* AppDelegate.swift in Sources */,
@@ -313,7 +310,7 @@
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
@@ -334,7 +331,7 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_OPTIMIZATION_LEVEL = 0;
@@ -348,7 +345,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.3;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
@@ -363,7 +360,7 @@
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
@@ -384,7 +381,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
@@ -392,7 +389,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.3;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
 				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
@@ -406,16 +403,19 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
-				DEVELOPMENT_TEAM = 8FH9PSF7AS;
+				DEVELOPMENT_TEAM = J85L3652P7;
 				GCC_GENERATE_TEST_COVERAGE_FILES = NO;
 				INFOPLIST_FILE = kaamelott/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.hubmobile.kaamelott;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE = "";
 				PROVISIONING_PROFILE_SPECIFIER = "";
-				SWIFT_VERSION = 3.0;
+				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
 		};
@@ -425,16 +425,19 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
-				DEVELOPMENT_TEAM = 8FH9PSF7AS;
+				DEVELOPMENT_TEAM = J85L3652P7;
 				GCC_GENERATE_TEST_COVERAGE_FILES = NO;
 				INFOPLIST_FILE = kaamelott/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.hubmobile.kaamelott;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE = "";
 				PROVISIONING_PROFILE_SPECIFIER = "";
-				SWIFT_VERSION = 3.0;
+				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
 		};
